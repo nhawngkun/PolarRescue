@@ -1,0 +1,42 @@
+📜 HOW TO PLAY
+1. CONTROLS
+
+👆 Move: Swipe the screen (Up/Down/Left/Right) to push the character to slide.
+
+🔄 Change turn: Press the "Change Person" button on the screen to choose another character.
+
+(Only control the character with the arrow on the head).
+
+2. MISSION
+
+🐻 Bear:
+
+Take the Bear to the ice house of the same color as it.
+
+Note: If the map does not have that color house, the Bear can stand anywhere.
+
+⚠️ Don't let the Bear fall into the water!
+
+🦭 Seal:
+
+The Seal wants to return to the ocean!
+
+Find a way for the Seal to safely exit the map (into the water).
+
+3. ITEM: THE SPRING
+
+🌀 Pick up Spring: Walk over the spring to equip. Use it permanently without losing it.
+
+🔙 Bounce:
+
+When you have a spring, if you hit a Wall or another person -> You will automatically bounce back 1 space.
+
+😵 Stun:
+
+If you hit an obstacle, but your back is also blocked (by a Wall or another person).
+
+You will be stuck between the two ends -> Shake and Stand still (Cannot bounce back).
+
+4. WIN
+
+The level is completed when all the Bears have gone home and the Seals have set sail.
